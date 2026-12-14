@@ -148,6 +148,11 @@ sha256sum runs/vanilla/final.pt runs/moe_ativos/final.pt runs/moe_totais/final.p
 | `runs/moe_totais/final.pt` | `07a5f01521c9378b148eff19c14627455bf543fc8b73f2ab30ad843a3cef5c82` |
 | `runs/rope/final.pt` | `dcf55c11250016388fe6eabe82281901f6e8bd6c14428fc15876668a9b5194cf` |
 
+Checkpoints entregues (os hashes acima conferem com estes arquivos):
+
+- Melhor modelo (RoPE): [runs/rope/final.pt](https://drive.google.com/file/d/1O-vRApCWGm00nYLFAutWEY6NCQG5V9qV/view?usp=sharing)
+- Vanilla: [runs/vanilla/final.pt](https://drive.google.com/file/d/1725ySD10XkcYvjkpPPnoopxrmkJhBBJS/view?usp=sharing)
+
 Depois da liberação do teste:
 
 ```bash
