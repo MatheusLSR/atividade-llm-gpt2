@@ -143,10 +143,10 @@ sha256sum runs/vanilla/final.pt runs/moe_ativos/final.pt runs/moe_totais/final.p
 
 | Checkpoint | SHA-256 |
 |---|---|
-| `runs/vanilla/final.pt` | *(preencher)* |
-| `runs/moe_ativos/final.pt` | *(preencher)* |
-| `runs/moe_totais/final.pt` | *(preencher)* |
-| `runs/rope/final.pt` | *(preencher)* |
+| `runs/vanilla/final.pt` | `da9911c9835ce252a7d7bf37788f914f1b052f6715fbe1786f0560f7ca16f544` |
+| `runs/moe_ativos/final.pt` | `f3073b679daedb6301e89a0529fd82598b7b80f332edf21a02ee66c013f4671e` |
+| `runs/moe_totais/final.pt` | `07a5f01521c9378b148eff19c14627455bf543fc8b73f2ab30ad843a3cef5c82` |
+| `runs/rope/final.pt` | `dcf55c11250016388fe6eabe82281901f6e8bd6c14428fc15876668a9b5194cf` |
 
 Depois da liberação do teste:
 
