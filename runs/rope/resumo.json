@@ -1,0 +1,14 @@
+{
+  "nome": "rope",
+  "parametros_total": 11348480,
+  "parametros_ativos_por_token": 11348480,
+  "passos": 1675,
+  "tokens_treino": 27443200,
+  "loss_val": 4.215644131859376,
+  "ppl_val": 67.73778388623175,
+  "bpb_val": 1.2159421492149,
+  "tokens_por_s_medio": 163619.55126767507,
+  "mem_pico_mb": 4301.77978515625,
+  "tempo_parede_s": 275.4910764694214,
+  "gpu": "Tesla T4"
+}

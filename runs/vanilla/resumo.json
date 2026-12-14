@@ -1,0 +1,14 @@
+{
+  "nome": "vanilla",
+  "parametros_total": 11414016,
+  "parametros_ativos_por_token": 11414016,
+  "passos": 1675,
+  "tokens_treino": 27443200,
+  "loss_val": 4.596629714717952,
+  "ppl_val": 99.14958949527512,
+  "bpb_val": 1.3258319819310742,
+  "tokens_por_s_medio": 165713.30148403297,
+  "mem_pico_mb": 4302.3447265625,
+  "tempo_parede_s": 242.88875126838684,
+  "gpu": "Tesla T4"
+}

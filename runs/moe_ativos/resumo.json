@@ -1,0 +1,14 @@
+{
+  "nome": "moe_ativos",
+  "parametros_total": 17733120,
+  "parametros_ativos_por_token": 11423232,
+  "passos": 1675,
+  "tokens_treino": 27443200,
+  "loss_val": 4.506416225371383,
+  "ppl_val": 90.59655838178384,
+  "bpb_val": 1.2998111934837675,
+  "tokens_por_s_medio": 130697.08688404897,
+  "mem_pico_mb": 4540.611328125,
+  "tempo_parede_s": 316.60606598854065,
+  "gpu": "Tesla T4"
+}

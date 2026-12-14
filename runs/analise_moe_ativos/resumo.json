@@ -1,0 +1,70 @@
+{
+  "modelo": "moe_ativos",
+  "tokens_analisados": 1575936,
+  "camadas": [
+    {
+      "camada": 0,
+      "fracao_por_especialista": [
+        0.1328,
+        0.0871,
+        0.1245,
+        0.1349,
+        0.1301,
+        0.1113,
+        0.1779,
+        0.1014
+      ],
+      "entropia_normalizada": 0.9902854885469158,
+      "im_normalizada_categoria": 0.14258335016924337,
+      "im_normalizada_centro": 0.00043012516844739433
+    },
+    {
+      "camada": 1,
+      "fracao_por_especialista": [
+        0.1298,
+        0.1677,
+        0.0837,
+        0.1516,
+        0.1863,
+        0.0756,
+        0.1227,
+        0.0827
+      ],
+      "entropia_normalizada": 0.976136429270464,
+      "im_normalizada_categoria": 0.28514069126168506,
+      "im_normalizada_centro": 0.0008541762515563071
+    },
+    {
+      "camada": 2,
+      "fracao_por_especialista": [
+        0.1296,
+        0.2465,
+        0.1444,
+        0.1271,
+        0.1046,
+        0.1219,
+        0.0653,
+        0.0607
+      ],
+      "entropia_normalizada": 0.9581556599639981,
+      "im_normalizada_categoria": 0.465266331779121,
+      "im_normalizada_centro": 0.0011292485902181873
+    },
+    {
+      "camada": 3,
+      "fracao_por_especialista": [
+        0.2013,
+        0.1288,
+        0.0798,
+        0.1133,
+        0.0594,
+        0.1356,
+        0.0985,
+        0.1833
+      ],
+      "entropia_normalizada": 0.9680688559299316,
+      "im_normalizada_categoria": 0.503526646213769,
+      "im_normalizada_centro": 0.0017442883763504995
+    }
+  ]
+}

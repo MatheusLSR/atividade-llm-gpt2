@@ -1,0 +1,40 @@
+{
+  "nome": "moe_totais",
+  "descricao": "MoE 8 especialistas top-2, mesmos parâmetros TOTAIS que o vanilla (treino 3): cada especialista tem 1/8 da largura do FFN (8 x 128 = 1024)",
+  "modelo": {
+    "vocab_size": 16000,
+    "context_length": 256,
+    "emb_dim": 256,
+    "n_heads": 4,
+    "n_layers": 4,
+    "drop_rate": 0.1,
+    "qkv_bias": false,
+    "ffn": "moe",
+    "posicao": "aprendida",
+    "n_especialistas": 8,
+    "top_k": 2,
+    "dim_especialista": 128,
+    "atencao": "sdpa"
+  },
+  "treino": {
+    "batch_size": 64,
+    "epocas": 1,
+    "semente": 123,
+    "lr_inicial": 1e-05,
+    "lr_pico": 0.001,
+    "lr_min": 0.0001,
+    "warmup_frac": 0.05,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "coef_aux": 0.01,
+    "n_avaliacoes": 10,
+    "log_cada": 50,
+    "checkpoint_cada": 500
+  },
+  "otimizacoes": {
+    "amp": true,
+    "sdpa": true,
+    "adamw_fused": true,
+    "compile": true
+  }
+}
