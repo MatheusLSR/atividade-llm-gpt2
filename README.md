@@ -152,6 +152,8 @@ Checkpoints entregues (os hashes acima conferem com estes arquivos):
 
 - Melhor modelo (RoPE): [runs/rope/final.pt](https://drive.google.com/file/d/1O-vRApCWGm00nYLFAutWEY6NCQG5V9qV/view?usp=sharing)
 - Vanilla: [runs/vanilla/final.pt](https://drive.google.com/file/d/1725ySD10XkcYvjkpPPnoopxrmkJhBBJS/view?usp=sharing)
+- MoE iso-ativos: [runs/moe_ativos/final.pt](https://drive.google.com/file/d/1J7h7A7_3gzAh14uhTWMdTTnQjQkoN57a/view?usp=sharing)
+- MoE iso-totais: [runs/moe_totais/final.pt](https://drive.google.com/file/d/1V989D3XZINPI--z5JUBJSOnzNiv3jYEO/view?usp=sharing)
 
 Depois da liberação do teste:
 
